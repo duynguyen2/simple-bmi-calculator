@@ -1,3 +1,7 @@
+# Simple BMI Calculator with React + Vite
+
+This is a simple BMI calculator created using React and Vite. This is a small introductory react project with nothing too special. It takes height in feet and inches, weight in pounds and converts them to calculate BMI with the metric calculation.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
