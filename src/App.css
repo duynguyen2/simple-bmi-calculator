@@ -40,3 +40,19 @@
 .read-the-docs {
   color: #888;
 }
+
+.input-portion {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+}
+
+.input-portion label {
+  margin: 20px;
+}
+
+.input-portion input {
+  width: 20rem;
+  height: 2rem;
+  padding: 0px 1rem;
+}

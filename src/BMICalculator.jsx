@@ -43,7 +43,7 @@ function BMICalculator () {
     return (
         <div>
             <h1>BMI Calculator</h1>
-            <div>
+            <div className="input-portion">
                 <label>Height (Feet):</label>
                 <input
                     type="number"
@@ -52,7 +52,7 @@ function BMICalculator () {
                  />
             </div>
 
-            <div>
+            <div className="input-portion">
                 <label>Height (Inches):</label>
                 <input
                     type="number"
@@ -61,7 +61,7 @@ function BMICalculator () {
                  />
             </div>
 
-            <div>
+            <div className="input-portion">
                 <label>Weight (lbs):</label>
                 <input
                     type="number"
